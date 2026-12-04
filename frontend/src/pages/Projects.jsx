@@ -13,15 +13,15 @@ const projects = [
   //   demo: "https://rhacademy.in",
   //   github: "https://github.com/fahimlisl/rhacademy",
   // },
-  {
-    title: "Role-Based School Management System",
-    description:
-      "A full-stack school management system powered by secure role-based authentication, enabling Admin, Teacher, and Student dashboards.",
-    tech: ["React","MongoDB","Express", "Razorpay", "Node.js"],
-    image: "https://res.cloudinary.com/dkrwq4wvi/image/upload/v1765650152/school.fahim.in.png",
-    demo: "https://school.fahim.in",
-    github: "https://github.com/fahimlisl/school",
-  },
+  // {
+  //   title: "Role-Based School Management System",
+  //   description:
+  //     "A full-stack school management system powered by secure role-based authentication, enabling Admin, Teacher, and Student dashboards.",
+  //   tech: ["React","MongoDB","Express", "Razorpay", "Node.js"],
+  //   image: "https://res.cloudinary.com/dkrwq4wvi/image/upload/v1765650152/school.fahim.in.png",
+  //   demo: "https://school.fahim.in",
+  //   github: "https://github.com/fahimlisl/school",
+  // },
   {
     title: "Hospital Management System",
     description:
